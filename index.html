@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compliance ShieldZ | Consultoría Especializada</title>
+    <style>
+        :root {
+            --azul-ejecutivo: #003366;
+            --verde-corporativo: #005a32;
+            --rojo-oscuro: #8b0000;
+            --gris-claro: #f4f7f6;
+            --blanco: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: var(--gris-claro);
+        }
+
+        /* Estilo Tecnológico de Fondo */
+        header {
+            background: linear-gradient(135deg, var(--azul-ejecutivo) 0%, #001a33 100%);
+            color: var(--blanco);
+            padding: 4rem 2rem;
+            text-align: center;
+            border-bottom: 5px solid var(--rojo-oscuro);
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: radial-gradient(circle, rgba(255,255,255,0.05) 1px, transparent 1px);
+            background-size: 30px 30px;
+            opacity: 0.3;
+        }
+
+        nav {
+            background: var(--blanco);
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--azul-ejecutivo);
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            color: var(--azul-ejecutivo);
+            border-bottom: 3px solid var(--verde-corporativo);
+            display: inline-block;
+            margin-bottom: 2rem;
+        }
+
+        /* Grid de Servicios */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 4rem;
+        }
+
+        .card {
+            background: var(--blanco);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 5px solid var(--verde-corporativo);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-left-color: var(--rojo-oscuro);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--azul-ejecutivo);
+        }
+
+        /* Formulario */
+        .contact-form {
+            background: var(--azul-ejecutivo);
+            color: white;
+            padding: 3rem;
+            border-radius: 10px;
+        }
+
+        .contact-form input, .contact-form textarea, .contact-form select {
+            width: 100%;
+            padding: 0.8rem;
+            margin-bottom: 1rem;
+            border-radius: 4px;
+            border: none;
+        }
+
+        .btn {
+            background: var(--rojo-oscuro);
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #222;
+            color: #ccc;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>COMPLIANCE SHIELDZ</h1>
+    <p>Integridad, Tecnología y Control Interno para la Excelencia Empresarial</p>
+</header>
+
+<nav>
+    <a href="#compliance">Compliance</a>
+    <a href="#controles">Controles Internos</a>
+    <a href="#blog">Artículos</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<div class="container">
+    
+    <section id="compliance">
+        <center><h2 class="section-title">I. Servicios de Compliance</h2></center>
+        <div class="services-grid">
+            <div class="card"><h3>1. Anticorrupción</h3><p>Modelos de prevención y estándares ISO 37001.</p></div>
+            <div class="card"><h3>2. AML (Antilavado)</h3><p>Prevención de lavado de activos y financiamiento del terrorismo.</p></div>
+            <div class="card"><h3>3. Protección de Datos</h3><p>Cumplimiento normativo y seguridad de la privacidad.</p></div>
+            <div class="card"><h3>4. Ambiental</h3><p>Asesoría en riesgos ambientales y criterios ESG.</p></div>
+            <div class="card"><h3>5. Derechos Humanos</h3><p>Debida diligencia en la cadena de suministro.</p></div>
+            <div class="card"><h3>6. IA Aplicada</h3><p>Gobernanza ética y regulación de algoritmos.</p></div>
+            <div class="card"><h3>7. Formación Ética</h3><p>Capacitación en integridad corporativa.</p></div>
+            <div class="card"><h3>8. Auditoría</h3><p>Evaluación independiente de sistemas de gestión.</p></div>
+        </div>
+    </section>
+
+    <section id="controles">
+        <center><h2 class="section-title">II. Controles Internos</h2></center>
+        <div class="services-grid">
+            <div class="card"><h3>Diseño</h3><p>Arquitectura de marcos de control (COSO).</p></div>
+            <div class="card"><h3>Implementación</h3><p>Despliegue operativo de políticas y procesos.</p></div>
+            <div class="card"><h3>Evaluación</h3><p>Diagnóstico y pruebas de efectividad.</p></div>
+            <div class="card"><h3>Capacitación</h3><p>Entrenamiento especializado para equipos de control.</p></div>
+        </div>
+    </section>
+
+    <section id="blog">
+        <center><h2 class="section-title">Publicaciones y Artículos</h2></center>
+        <div style="background: white; padding: 2rem; border-radius: 8px;">
+            <h3>Última Entrada: El futuro del Compliance con IA</h3>
+            <p>Próximamente publicaremos artículos detallados sobre las nuevas regulaciones en Perú...</p>
+            <a href="#" style="color: var(--rojo-oscuro);">Leer más →</a>
+        </div>
+    </section>
+
+    <section id="contacto" style="margin-top: 4rem;">
+        <div class="contact-form">
+            <h2>Contacte con un Especialista</h2>
+            <form>
+                <input type="text" placeholder="Nombre Completo" required>
+                <input type="email" placeholder="Correo Electrónico Corporativo" required>
+                <select>
+                    <option value="">Seleccione el servicio de interés</option>
+                    <option value="compliance">Compliance (IA, Anticorrupción, etc.)</option>
+                    <option value="controles">Controles Internos</option>
+                    <option value="capacitacion">Capacitación y Auditoría</option>
+                </select>
+                <textarea rows="5" placeholder="¿En qué podemos ayudarle?"></textarea>
+                <button type="submit" class="btn">ENVIAR CONSULTA</button>
+            </form>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Compliance ShieldZ - Ingeniería en Integridad y Tecnología.</p>
+</footer>
+
+</body>
+</html>
